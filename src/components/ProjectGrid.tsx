@@ -32,7 +32,11 @@ export default function ProjectGrid() {
   }, []);
 
   return (
-    <section id="work" ref={gridRef} className="px-6 py-24 md:px-10 md:py-36">
+    <section
+      id="work"
+      ref={gridRef}
+      className="relative z-40 px-6 py-24 md:px-10 md:py-36"
+    >
       <div className="mb-16 flex items-end justify-between md:mb-24">
         <h2 className="font-display text-4xl italic md:text-6xl">
           Selected work
